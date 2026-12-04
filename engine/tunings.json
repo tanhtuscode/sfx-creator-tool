@@ -1,0 +1,427 @@
+{
+ "BrettTenor_NV_Main_A#3_vl3_rr1": {
+  "root": "A#4",
+  "cents": -1,
+  "method": "peaks",
+  "note": "VCSL tenor sax names sit one octave low"
+ },
+ "BrettTenor_NV_Main_C4_vl3_rr1": {
+  "root": "C5",
+  "cents": -1,
+  "method": "peaks"
+ },
+ "BrettTenor_NV_Main_D4_vl3_rr1": {
+  "root": "D5",
+  "cents": -6,
+  "method": "yin"
+ },
+ "BrettTenor_NV_Main_E4_vl3_rr1": {
+  "root": "E5",
+  "cents": -3,
+  "method": "peaks"
+ },
+ "BrettTenor_NV_Main_A#4_vl3_rr1": {
+  "root": "A#5",
+  "cents": -1,
+  "method": "peaks"
+ },
+ "BrettTenor_NV_Main_C5_vl3_rr1": {
+  "root": "C6",
+  "cents": -5,
+  "method": "yin"
+ },
+ "BrettTenor_NV_Main_D5_vl3_rr1": {
+  "root": "D6",
+  "cents": -6,
+  "method": "yin"
+ },
+ "BrettTenor_NV_Main_E5_vl3_rr1": {
+  "root": "E6",
+  "cents": 19,
+  "method": "yin"
+ },
+ "FMPiano_C1_vl2": {
+  "root": "C1",
+  "cents": 1,
+  "method": "yin",
+  "note": "TX81Z FM piano names are real pitch"
+ },
+ "FMPiano_E1_vl2": {
+  "root": "E1",
+  "cents": 1,
+  "method": "yin"
+ },
+ "FMPiano_G#1_vl2": {
+  "root": "G#1",
+  "cents": -1,
+  "method": "yin"
+ },
+ "FMPiano_C2_vl2": {
+  "root": "C2",
+  "cents": 0,
+  "method": "yin"
+ },
+ "FMPiano_E2_vl2": {
+  "root": "E2",
+  "cents": 1,
+  "method": "yin"
+ },
+ "FMPiano_G#2_vl2": {
+  "root": "G#2",
+  "cents": 1,
+  "method": "yin"
+ },
+ "FMPiano_C3_vl2": {
+  "root": "C3",
+  "cents": 0,
+  "method": "yin"
+ },
+ "FMPiano_E3_vl2": {
+  "root": "E3",
+  "cents": 1,
+  "method": "yin"
+ },
+ "FMPiano_G#3_vl2": {
+  "root": "G#3",
+  "cents": 1,
+  "method": "yin"
+ },
+ "FMPiano_C4_vl2": {
+  "root": "C4",
+  "cents": 4,
+  "method": "yin"
+ },
+ "FMPiano_E4_vl2": {
+  "root": "E4",
+  "cents": -5,
+  "method": "yin"
+ },
+ "FMPiano_G#4_vl2": {
+  "root": "G#4",
+  "cents": -6,
+  "method": "yin"
+ },
+ "FMPiano_C5_vl2": {
+  "root": "C5",
+  "cents": -5,
+  "method": "yin"
+ },
+ "Clavisynth_C2_vl3": {
+  "root": "C4",
+  "cents": 2,
+  "method": "peaks",
+  "note": "TX81Z clavisynth names sit two octaves low"
+ },
+ "Clavisynth_E2_vl3": {
+  "root": "E4",
+  "cents": 7,
+  "method": "yin"
+ },
+ "Clavisynth_G#2_vl3": {
+  "root": "G#4",
+  "cents": 9,
+  "method": "yin"
+ },
+ "Clavisynth_C3_vl3": {
+  "root": "C5",
+  "cents": 2,
+  "method": "peaks"
+ },
+ "Clavisynth_E3_vl3": {
+  "root": "E5",
+  "cents": -5,
+  "method": "yin"
+ },
+ "Clavisynth_G#3_vl3": {
+  "root": "G#5",
+  "cents": -6,
+  "method": "yin"
+ },
+ "GPiano_sus_A1_v3_rr1_Player": {
+  "root": "A2",
+  "cents": 1,
+  "method": "yin",
+  "note": "VCSL Kawai grand names sit one octave low; v1 soft, v2 mid, v3 loud"
+ },
+ "GPiano_sus_C2_v3_rr1_Player": {
+  "root": "C3",
+  "cents": 9,
+  "method": "yin"
+ },
+ "GPiano_sus_D2_v3_rr1_Player": {
+  "root": "D3",
+  "cents": 5,
+  "method": "yin"
+ },
+ "GPiano_sus_E2_v3_rr1_Player": {
+  "root": "E3",
+  "cents": 1,
+  "method": "yin"
+ },
+ "GPiano_sus_A#2_v3_rr1_Player": {
+  "root": "A#3",
+  "cents": -1,
+  "method": "yin"
+ },
+ "GPiano_sus_C3_v3_rr1_Player": {
+  "root": "C4",
+  "cents": 4,
+  "method": "yin"
+ },
+ "GPiano_sus_D3_v3_rr1_Player": {
+  "root": "D4",
+  "cents": -6,
+  "method": "yin"
+ },
+ "GPiano_sus_E3_v3_rr1_Player": {
+  "root": "E4",
+  "cents": -5,
+  "method": "yin"
+ },
+ "GPiano_sus_F#3_v3_rr1_Player": {
+  "root": "F#4",
+  "cents": 10,
+  "method": "yin"
+ },
+ "GPiano_sus_G#3_v3_rr1_Player": {
+  "root": "G#4",
+  "cents": -6,
+  "method": "yin"
+ },
+ "GPiano_sus_C4_v3_rr1_Player": {
+  "root": "C5",
+  "cents": -5,
+  "method": "yin"
+ },
+ "GPiano_sus_D4_v3_rr1_Player": {
+  "root": "D5",
+  "cents": -6,
+  "method": "yin"
+ },
+ "GPiano_sus_E4_v3_rr1_Player": {
+  "root": "E5",
+  "cents": -5,
+  "method": "yin"
+ },
+ "GPiano_sus_G#4_v3_rr1_Player": {
+  "root": "G#5",
+  "cents": -6,
+  "method": "yin"
+ },
+ "GPiano_sus_A#4_v3_rr1_Player": {
+  "root": "A#5",
+  "cents": 16,
+  "method": "yin"
+ },
+ "GPiano_sus_C5_v3_rr1_Player": {
+  "root": "C6",
+  "cents": -5,
+  "method": "yin"
+ },
+ "GPiano_sus_A1_v1_rr1_Player": {
+  "root": "A2",
+  "cents": -8,
+  "method": "yin"
+ },
+ "GPiano_sus_A#2_v1_rr1_Player": {
+  "root": "A#3",
+  "cents": -8,
+  "method": "yin"
+ },
+ "GPiano_sus_F#3_v1_rr1_Player": {
+  "root": "F#4",
+  "cents": -4,
+  "method": "yin"
+ },
+ "GPiano_sus_F#4_v1_rr1_Player": {
+  "root": "F#5",
+  "cents": 0,
+  "method": "yin"
+ },
+ "GPiano_sus_A#4_v1_rr1_Player": {
+  "root": "A#5",
+  "cents": 0,
+  "method": "yin"
+ },
+ "GPiano_sus_C5_v1_rr1_Player": {
+  "root": "C6",
+  "cents": -1,
+  "method": "yin"
+ },
+ "Vibes_soft_B3_v1_rr1_Main": {
+  "root": "B4",
+  "cents": 3,
+  "method": "yin",
+  "note": "VCSL vibraphone names sit one octave low"
+ },
+ "Vibes_soft_D4_v1_rr1_Main": {
+  "root": "D5",
+  "cents": -6,
+  "method": "yin"
+ },
+ "Vibes_soft_F4_v1_rr1_Main": {
+  "root": "F5",
+  "cents": -7,
+  "method": "yin"
+ },
+ "Vibes_soft_A4_v1_rr1_Main": {
+  "root": "A5",
+  "cents": -14,
+  "method": "yin"
+ },
+ "Vibes_soft_C5_v1_rr1_Main": {
+  "root": "C6",
+  "cents": -5,
+  "method": "yin"
+ },
+ "Vibes_soft_E5_v1_rr1_Main": {
+  "root": "E6",
+  "cents": 19,
+  "method": "yin"
+ },
+ "Vibes_bowed_A2_rr1_Main": {
+  "root": "A3",
+  "cents": 0,
+  "method": "yin",
+  "note": "slow swell 0.2-0.9 s"
+ },
+ "Vibes_bowed_G3_rr1_Main": {
+  "root": "G4",
+  "cents": -8,
+  "method": "yin"
+ },
+ "Vibes_bowed_D4_rr1_Main": {
+  "root": "D5",
+  "cents": -6,
+  "method": "yin"
+ },
+ "Vibes_bowed_A4_rr1_Main": {
+  "root": "A5",
+  "cents": -14,
+  "method": "yin"
+ },
+ "Marimba_hit_Outrigger_G2_med_01": {
+  "root": "G3",
+  "cents": 6,
+  "method": "peaks",
+  "note": "VCSL marimba names sit one octave low"
+ },
+ "Marimba_hit_Outrigger_B2_med_01": {
+  "root": "B3",
+  "cents": -6,
+  "method": "peaks"
+ },
+ "Marimba_hit_Outrigger_F3_med_01": {
+  "root": "F4",
+  "cents": -7,
+  "method": "peaks"
+ },
+ "Marimba_hit_Outrigger_C4_med_01": {
+  "root": "C5",
+  "cents": 14,
+  "method": "peaks"
+ },
+ "Marimba_hit_Outrigger_G4_med_01": {
+  "root": "G5",
+  "cents": 6,
+  "method": "peaks"
+ },
+ "Marimba_hit_Outrigger_B4_med_01": {
+  "root": "B5",
+  "cents": -14,
+  "method": "peaks"
+ },
+ "Marimba_hit_Outrigger_F5_med_01": {
+  "root": "F6",
+  "cents": 18,
+  "method": "peaks"
+ },
+ "Mbira6_Normal_MainSpirit_B2_k8_vl3_rr2": {
+  "root": "B3",
+  "cents": -7,
+  "method": "peaks",
+  "note": "Kenya kalimba, hand-tuned per tine"
+ },
+ "Mbira6_Normal_MainSpirit_B3_k12_vl3_rr2": {
+  "root": "B4",
+  "cents": 18,
+  "method": "peaks"
+ },
+ "Mbira6_Normal_MainSpirit_C#3_k7_vl3_rr2": {
+  "root": "C#4",
+  "cents": 18,
+  "method": "peaks"
+ },
+ "Mbira6_Normal_MainSpirit_C#4_k2_vl3_rr2": {
+  "root": "C#5",
+  "cents": 21,
+  "method": "peaks"
+ },
+ "Mbira6_Normal_MainSpirit_D#3_k9_vl3_rr2": {
+  "root": "D#4",
+  "cents": -12,
+  "method": "peaks"
+ },
+ "Mbira6_Normal_MainSpirit_D#4_k13_vl3_rr2": {
+  "root": "D#5",
+  "cents": 27,
+  "method": "peaks"
+ },
+ "Mbira6_Normal_MainSpirit_F#3_k10_vl3_rr2": {
+  "root": "F#4",
+  "cents": 5,
+  "method": "peaks"
+ },
+ "Mbira6_Normal_MainSpirit_F#4_k14_vl3_rr2": {
+  "root": "F#5",
+  "cents": 35,
+  "method": "peaks"
+ },
+ "Mbira6_Normal_MainSpirit_G#3_k4_vl3_rr2": {
+  "root": "G#4",
+  "cents": 24,
+  "method": "peaks"
+ },
+ "Mbira6_Normal_MainSpirit_A4_k1_vl3_rr2": {
+  "root": "A5",
+  "cents": -36,
+  "method": "peaks"
+ },
+ "glass1_D#4_Slow_1_Main": {
+  "root": "D#5",
+  "cents": 30,
+  "method": "peaks",
+  "note": "wine glass, slow swell: use trim false"
+ },
+ "glass2_F#4_Slow_1_Main": {
+  "root": "F#5",
+  "cents": -10,
+  "method": "peaks"
+ },
+ "glass3_A#4_Slow_1_Main": {
+  "root": "A#5",
+  "cents": 45,
+  "method": "peaks"
+ },
+ "sus_F#4_r01_main": {
+  "root": "F#5",
+  "cents": 5,
+  "method": "peaks",
+  "note": "hand chimes"
+ },
+ "sus_F#5_r01_main": {
+  "root": "F#6",
+  "cents": 1,
+  "method": "peaks"
+ },
+ "sus_A#3_r01_main": {
+  "root": "A#4",
+  "cents": -1,
+  "method": "peaks"
+ },
+ "sus_A#5_r01_main": {
+  "root": "A#6",
+  "cents": -17,
+  "method": "peaks"
+ }
+}

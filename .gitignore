@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Third-party plugins, installers and their binaries (see PLUGINS.md)
+plugins/
+downloads/
+AGML Library/
+AGML_2_3_1_Complete_Installer/
+Ample Sound/
+*.dll
+*.exe
+
+# This machine's own sample folders and plugin paths (see engine/libraries.json)
+engine/libraries.local.json
+
+# Render output (rebuild with the scripts in projects/)
+deliverables/
+projects/out/
+test/tmp/
+examples/*/out/
+
+# Reference tracks and their analyses are kept local only
+research/reference/
+
+# Local tooling / OS
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

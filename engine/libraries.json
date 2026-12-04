@@ -1,0 +1,14 @@
+{
+ "_comment": "Shared registry. Put your own sample folders and plugin paths in engine/libraries.local.json (same shape, gitignored); entries there override these by id. Relative paths resolve against the repo root, ~ against your home folder.",
+ "local": [],
+ "avoid": [],
+ "plugins": [
+  { "id": "dexed", "name": "Dexed (DX7 FM)", "path": "plugins/Dexed.vst3/Contents/x86_64-win/Dexed.vst3", "host": "pedalboard", "source": "https://github.com/asb2m10/dexed/releases/tag/v1.1.0", "license": "GPL-3.0", "note": "pedalboard could not scan the bundle folder; the inner binary is used. If that fails too, set host to dawdreamer with path plugins/Dexed.vst3" },
+  { "id": "surge-xt", "name": "Surge XT", "path": "plugins/Surge Synth Team/Surge XT.vst3", "host": "pedalboard", "source": "https://github.com/surge-synthesizer/surge/releases/tag/Nightly", "license": "GPL-3.0", "note": "portable build; SurgeXTData sits next to the plugin" },
+  { "id": "sfizz", "name": "sfizz_render (SFZ sampler CLI)", "path": "plugins/sfizz/sfizz_render.exe", "host": "cli", "source": "https://github.com/sfztools/sfizz/releases/tag/1.2.3", "license": "BSD-2", "note": "plays any .sfz (VSCO 2 CE / VCSL ship .sfz mappings with round robins and velocity layers)" },
+  { "id": "ample-guitar-m-lite", "name": "Ample Guitar M Lite II (acoustic guitar)", "path": "C:/Program Files/VSTPlugins/Ample Guitar M Lite II.dll", "host": "dawdreamer", "source": "https://plugins4free.com/plugin/2233/", "license": "freeware", "note": "VST2 only (v2.3.1); install it, then set `path` to the installed .dll in engine/libraries.local.json" },
+  { "id": "ample-bass-p-lite", "name": "Ample Bass P Lite II (P-bass)", "path": "C:/Program Files/VSTPlugins/Ample Bass P Lite II.dll", "host": "dawdreamer", "source": "https://plugins4free.com/plugin/2505/", "license": "freeware", "note": "VST2 only; install it, then set `path` in engine/libraries.local.json if it differs" },
+  { "id": "ample-cloudrum", "name": "Ample Percussion Cloudrum (steel tongue drum)", "path": "C:/Program Files/VSTPlugins/Ample Percussion Cloudrum.dll", "host": "dawdreamer", "source": "https://plugins4free.com/plugin/3181/", "license": "freeware", "note": "zip with installer inside; VST2 only; install it, then set `path` in engine/libraries.local.json if it differs" },
+  { "id": "odin2", "name": "Odin 2 (synth)", "path": "C:/Program Files/Common Files/VST3/Odin2.vst3", "host": "pedalboard", "source": "https://github.com/TheWaveWarden/odin2/releases", "license": "GPL-3.0", "note": "install it, then set `path` in engine/libraries.local.json if it differs" }
+ ]
+}

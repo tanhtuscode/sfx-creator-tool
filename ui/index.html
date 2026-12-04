@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SoundToolCreator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">SoundToolCreator <span class="sub">agent-first DAW</span></div>
+  <label>Project <select id="projectSelect"></select></label>
+  <button id="newProject" title="Create a new project">+ New</button>
+  <label>Name <input id="name" size="14"></label>
+  <label>BPM <input id="bpm" type="number" min="40" max="240" step="0.1" style="width:4.5em"></label>
+  <label>Swing <input id="swing" type="number" min="0.5" max="0.75" step="0.01" style="width:4em"></label>
+  <label>Bars <input id="bars" type="number" min="1" max="256" style="width:3.5em"></label>
+  <label>Key <input id="key" size="7"></label>
+  <label><input id="loop" type="checkbox"> loop</label>
+  <button id="render" class="primary">Render</button>
+  <button id="play" disabled>Play</button>
+  <span id="status" class="status">no project</span>
+</header>
+
+<section id="arrange">
+  <div id="trackList">
+    <div class="tl-head"><span>Tracks</span><button id="addTrack" title="Add a track">+</button></div>
+    <div id="tracks"></div>
+  </div>
+  <div id="arrangeScroll"><canvas id="arrangeCanvas" height="10"></canvas></div>
+</section>
+
+<section id="roll">
+  <div id="rollBar">
+    <span id="rollTitle">piano roll</span>
+    <button id="prevBars">&larr;</button>
+    <span id="rollRange"></span>
+    <button id="nextBars">&rarr;</button>
+    <label>bars <select id="viewBars"><option>1</option><option>2</option><option selected>4</option><option>8</option></select></label>
+    <span class="hint">click = add note &middot; click note = select &middot; drag = move &middot; drag right edge = length &middot; Delete = remove &middot; wheel = scroll pitches</span>
+  </div>
+  <div id="rollBody">
+    <canvas id="rollCanvas" width="1200" height="420"></canvas>
+    <aside id="inspector">
+      <h3>Note</h3>
+      <div id="noteFields" class="fields"></div>
+      <div class="row"><button id="deleteNote">Delete</button><button id="dupBar" title="Copy this track's notes in the visible first bar to the next bar">Copy bar &rarr;</button></div>
+      <h3>Track</h3>
+      <div id="trackFields" class="fields"></div>
+      <h3>Instrument</h3>
+      <pre id="instrumentInfo"></pre>
+    </aside>
+  </div>
+</section>
+
+<section id="renderPanel">
+  <div id="renderBar">
+    <span id="renderInfo">no render yet</span>
+    <audio id="audio" controls></audio>
+  </div>
+  <div id="previewWrap"><img id="preview" alt="waveform and spectrogram of the last render"><div id="playhead"></div><div id="barRuler"></div></div>
+  <div id="metrics"></div>
+  <div id="mixmap"></div>
+</section>
+<datalist id="roleList"><option>kick</option><option>bass</option><option>sub</option><option>snare</option><option>clap</option><option>drums</option><option>lead</option><option>vocal</option><option>keys</option><option>chords</option><option>arp</option><option>layer</option><option>perc</option><option>hats</option><option>strings</option><option>pad</option><option>texture</option><option>fx</option></datalist>
+
+<script src="app.js"></script>
+</body>
+</html>
